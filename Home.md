@@ -1,0 +1,18 @@
+# Welcome to the Action Bar Sync addon wiki!
+
+## Basic Information
+* Uses Ace 3.0 Libraries to implement: database, options and profiles.
+* Using a profile per action bar setup. See the How to Use page for more information.
+* Lookup Action Bar actions. Actions are mounts, pets, macros, spells and items.
+* View sync errors for the current logged on character.
+
+## Why I created this addon?
+In order to keep my right hand action bars "in sync" between my main and alts I would take a screenshot of my main character and then reference the screenshot to update the same action bars on my alts.
+
+## Future Features and/or Fixes
+* Localization
+* Improve Last Sync Errors tab to make the details more readable.
+* Move what is really not an option out of options into its own UI.
+* On Action ID Lookup, add a history of last 10 queries.
+* Add section to show all current action bar details captured.
+* Allow saving of various action bar configurations allowing characters to pick and choose which action bar config(s) to apply.
