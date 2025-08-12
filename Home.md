@@ -1,7 +1,7 @@
 # Welcome to the Action Bar Sync addon wiki!
 
 ## Basic Information
-* Uses Ace 3.0 Libraries to implement: database, options and profiles.
+* Uses Ace 3.0 Libraries to implement: events, console, database, options and profiles.
 * Using a profile per action bar setup. See the How to Use page for more information.
 * Lookup Action Bar actions. Actions are mounts, pets, macros, spells and items.
 * View sync errors for the current logged on character.
