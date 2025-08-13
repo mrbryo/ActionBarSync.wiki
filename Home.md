@@ -15,4 +15,5 @@ In order to keep my right hand action bars "in sync" between my main and alts I 
 * Move what is really not an option out of options into its own UI.
 * On Action ID Lookup, add a history of last 10 queries.
 * Add section to show all current action bar details captured.
+* Add flight bar.
 * Allow saving of various action bar configurations allowing characters to pick and choose which action bar config(s) to apply.
