@@ -9,8 +9,10 @@
 ## Why I created this addon?
 In order to keep my right hand action bars "in sync" between my main and alts I would take a screenshot of my main character and then reference the screenshot to update the same action bars on my alts.
 
+## Localization
+Go to CurseForge [Project Localization](https://legacy.curseforge.com/wow/addons/action-bar-sync/localization) to help with language translations.
+
 ## Future Features and/or Fixes
-* Localization
 * Improve Last Sync Errors tab to make the details more readable.
 * Move what is really not an option out of options into its own UI.
 * On Action ID Lookup, add a history of last 10 queries.
